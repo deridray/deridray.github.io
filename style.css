@@ -1,0 +1,136 @@
+:root {
+  --accent: #b7d084;
+  --line: #45483c;
+  background: #12140d;
+  color: #e3e3d7;
+  font: 16px/1.6 "JetBrainsMono Nerd Font", "JetBrains Mono", monospace;
+}
+
+body {
+  max-width: 42rem;
+  margin: 16vh auto 2rem;
+  padding: 0 1rem;
+}
+
+.panel {
+  padding: clamp(1rem, 4vw, 2rem);
+  background: #1a1c15;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+/* Header and navigation */
+header, nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+header {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+a[aria-current] {
+  color: var(--accent);
+}
+
+a[aria-current]::before { content: "["; }
+a[aria-current]::after { content: "]"; }
+
+/* Text and links */
+h1, h2 {
+  margin: 1.5rem 0 .75rem;
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Skills */
+.skills {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: .5rem 1rem;
+  margin: 0;
+}
+
+.skills dt {
+  color: #c6c8b9;
+}
+
+.skills dd {
+  margin: 0;
+}
+
+/* Socials */
+.social-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .75rem 1rem;
+  background: #12140d;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.social-icon {
+  color: #fff;
+  font-size: 1.5rem;
+  line-height: 1;
+  width: 1.75rem;
+  text-align: center;
+}
+
+.social-arrow {
+  margin-left: auto;
+}
+
+/* Projects */
+.links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  padding: .65rem 0;
+  color: var(--accent);
+}
+
+.links a + a {
+  border-top: 1px solid var(--line);
+}
+
+.links span {
+  color: #c6c8b9;
+  font-size: .875rem;
+}
+
+a:hover, a:focus-visible {
+  color: #d3ec9e;
+  text-decoration: underline;
+}
+
+@media (max-width: 36rem) {
+  body { margin-top: 2rem; }
+  nav { width: 100%; gap: .25rem; font-size: .875rem; }
+  .social-links { grid-template-columns: 1fr; }
+  .skills { grid-template-columns: 1fr; gap: .25rem; }
+  .skills dd + dt { margin-top: .5rem; }
+}
