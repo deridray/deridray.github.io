@@ -90,6 +90,16 @@ a {
   border-radius: 6px;
 }
 
+.social-links a:hover,
+.social-links a:focus-visible {
+  text-decoration: none;
+}
+
+.social-links a:hover span:first-of-type,
+.social-links a:focus-visible span:first-of-type {
+  text-decoration: underline;
+}
+
 .social-icon {
   color: #fff;
   font-size: 1.5rem;
