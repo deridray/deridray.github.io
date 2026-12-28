@@ -127,9 +127,19 @@ a {
   border-top: 1px solid var(--line);
 }
 
-.links span {
+.links .project-description {
   color: #c6c8b9;
   font-size: .875rem;
+}
+
+.links a:hover,
+.links a:focus-visible {
+  text-decoration: none;
+}
+
+.links a:hover .project-name,
+.links a:focus-visible .project-name {
+  text-decoration: underline;
 }
 
 a:hover, a:focus-visible {
